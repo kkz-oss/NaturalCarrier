@@ -1,16 +1,28 @@
 cff-version: "1.2.0"
+
 message: "If you use Natural Carrier in your research, please cite this software."
+
 type: software
+
 title: "Natural Carrier: Multi-Bit Ownership Evidence in Dark-Class Relations under Soft-Label Model Extraction"
+
 authors:
   - family-names: "Zhang"
     given-names: "Kun"
+
 version: "1.0.0"
+
 license: MIT
+
+url: "https://github.com/kkz-oss/NaturalCarrier"
+
+repository-code: "https://github.com/kkz-oss/NaturalCarrier"
+
 abstract: >-
   PyTorch reference implementation of multi-bit watermark embedding and
   ownership verification for CIFAR-10 and CIFAR-100. The verifier recovers
   a 32-bit payload from non-target class scores on natural images.
+
 keywords:
   - neural network watermarking
   - ownership verification

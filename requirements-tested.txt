@@ -1,0 +1,5 @@
+# CPU validation environment. Select the PyTorch CPU wheel index as in REPRODUCIBILITY.md.
+torch==2.8.0
+torchvision==0.23.0
+Pillow==11.3.0
+numpy==2.0.2
